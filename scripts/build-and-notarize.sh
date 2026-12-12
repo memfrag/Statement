@@ -5,7 +5,7 @@ set -euo pipefail
 SCHEME="Statement (Release)"
 APP_NAME="Statement"
 KEYCHAIN_PROFILE="notary"
-SPARKLE_VERSION="2.9.0"
+SPARKLE_VERSION="2.10.1"
 GH_REPO="memfrag/Statement"
 TEAM_ID="DR5YAK7GKS"
 
